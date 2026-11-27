@@ -12,3 +12,7 @@
 {"id":"I03","kind":"访谈回执","body":"夜场 Hou 取消本周预约，暂不再联络。","refs":["U04"],"attrs":{"appointment":"F13","status":"withdrawn","at":"2026-06-08"}}
 {"id":"C01","kind":"经历澄清","body":"我是木杭和 Hang，那两份反馈均是 6 月 3 日同一次行程 K11。","refs":["U01","U02","I01","I02"],"attrs":{"at":"2026-06-09","speaker":"木杭"}}
 {"id":"RULE","kind":"选样口径","body":"一轮至多两份邀请。同类主题优先无障碍、再预约、再排队与讲解。目标至少有一个周末和一个非周末经历；已覆盖的场景不重复占新邀请。择同优先级时以同意联络的时间在前者优先。","attrs":{"budget":2,"targets":["周末","非周末"]}}
+{"id":"U06","kind":"意见","body":"周末去沙洲厅听讲解，轮椅入口可用，约船在另一站没成行。愿回访。","refs":["S01","S02"],"attrs":{"author":"陈沿","trip":"K56","language":"zh","visit":"周末","at":"2026-06-06","contact_consented_at":"2026-06-09T09:00"}}
+{"id":"U07","kind":"意见","body":"工作日夜场沙洲厅没找到讲解，去湖口时另预约了船。愿回访。","refs":["S01","S02"],"attrs":{"author":"明川","trip":"K60","language":"zh","visit":"工作日","at":"2026-06-06","contact_consented_at":"2026-06-09T09:30"}}
+{"id":"I04","kind":"访谈回执","body":"井木已确认参加，原报名主题只有排队，访谈尚未开始。","refs":["U05"],"attrs":{"appointment":"F14","status":"confirmed","at":"2026-06-08"}}
+{"id":"I05","kind":"访谈记录","body":"木杭在 K11 同时确认可接触的入口问题和预约船问询，船没有实际乘坐。","refs":["I01","U01"],"attrs":{"appointment":"F11","status":"completed","at":"2026-06-09"}}
