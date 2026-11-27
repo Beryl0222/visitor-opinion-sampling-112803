@@ -1,0 +1,14 @@
+{"id":"S01","kind":"站点","body":"风栖湖，访客会说湖口、Windrest Lake。有步道、预约船。","attrs":{"aliases":["风栖湖","湖口","Windrest Lake"],"themes":["排队","无障碍","预约"]}}
+{"id":"S02","kind":"站点","body":"沙洲厅，另一处景点，入口宣传页沿用风栖湖活动标题。","attrs":{"aliases":["沙洲厅","Sandbar Hall"],"themes":["预约","讲解"]}}
+{"id":"U01","kind":"意见","body":"第一站风栖湖排半小时，早场轮椅口没开；第二站沙洲厅预约很顺。","refs":["S01","S02"],"attrs":{"author":"木杭","trip":"K11","language":"zh","visit":"工作日","at":"2026-06-03"}}
+{"id":"U02","kind":"意见","body":"At Sandbar Hall the booking worked well. At Windrest Lake the morning accessible gate was shut and I waited half an hour.","refs":["S01","S02"],"attrs":{"author":"Hang","language":"en","visit":"工作日","at":"2026-06-04"}}
+{"id":"U03","kind":"意见","body":"想试湖口的预约船，后来没成行。听木杭说早场要等。沙洲厅是我上周和亲友去的，普通入口没排队。","refs":["S01","S02","U01"],"attrs":{"author":"元冬","trip":"K23","language":"zh","visit":"周末","at":"2026-06-04"}}
+{"id":"U04","kind":"意见","body":"从沙洲厅回湖口，夜场讲解暂停。‘预约畅游两处’是公告标题，我到湖口仍改走步道。","refs":["S01","S02"],"attrs":{"author":"Hou","trip":"K41","language":"zh","visit":"夜场","at":"2026-06-05"}}
+{"id":"U05","kind":"意见","body":"周末湖口无障碍入口开着，但下雨后排队转到没有棚的路边。","refs":["S01"],"attrs":{"author":"井木","trip":"K52","language":"zh","visit":"周末","at":"2026-06-05"}}
+{"id":"N01","kind":"宣传","body":"预约畅游两处，普通入口无等待。滨湖通票新鲜上线。","refs":["S01","S02"],"attrs":{"author":"场馆营销号"}}
+{"id":"R01","kind":"转载申报","body":"文旅简报转了木杭早场一句和元冬对沙洲厅的一句，标题写‘两地均排队’。","refs":["U01","U03"],"attrs":{"publisher":"旅游简报","at":"2026-06-06"}}
+{"id":"I01","kind":"访谈回执","body":"木杭访谈已完成，话题是 K11 轮椅入口与约船。","refs":["U01"],"attrs":{"appointment":"F11","status":"completed","at":"2026-06-07"}}
+{"id":"I02","kind":"访谈回执","body":"Hang 的预约也已完成，用中文和英文讲同一天的两个点。","refs":["U02"],"attrs":{"appointment":"F12","status":"completed","at":"2026-06-07"}}
+{"id":"I03","kind":"访谈回执","body":"夜场 Hou 取消本周预约，暂不再联络。","refs":["U04"],"attrs":{"appointment":"F13","status":"withdrawn","at":"2026-06-08"}}
+{"id":"C01","kind":"经历澄清","body":"我是木杭和 Hang，那两份反馈均是 6 月 3 日同一次行程 K11。","refs":["U01","U02","I01","I02"],"attrs":{"at":"2026-06-09","speaker":"木杭"}}
+{"id":"RULE","kind":"选样口径","body":"一轮至多两份邀请。同类主题优先无障碍、再预约、再排队与讲解。目标至少有一个周末和一个非周末经历；已覆盖的场景不重复占新邀请。择同优先级时以同意联络的时间在前者优先。","attrs":{"budget":2,"targets":["周末","非周末"]}}
